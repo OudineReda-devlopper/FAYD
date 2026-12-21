@@ -190,7 +190,7 @@ html[data-theme="dark"] .hero{background:radial-gradient(900px 500px at 85% -10%
       <h1 data-i18n="h1">Vos reels, vos actus et vos fichiers, <em>au même endroit.</em></h1>
       <p class="lead" data-i18n="lead">Fayd est le réseau où l'on partage ce qu'on vit, ce qu'on lit et ce qu'on crée, et où l'on découvre les publications des autres dans un flux clair et rapide.</p>
       <div class="cta">
-        <a class="btn btn-primary" href="fayd.apk" download data-i18n="hero1">Télécharger l'APK</a>
+        <a class="btn btn-primary" href="https://raw.githubusercontent.com/OudineReda-devlopper/FAYD/refs/heads/main/fayd.apk" download data-i18n="hero1">Télécharger l'APK</a>
         <a class="btn btn-ghost" href="#features" data-i18n="hero2">Découvrir</a>
       </div>
       <p class="hint" data-i18n="hint">Gratuit · Disponible en français, anglais et arabe</p>
@@ -277,7 +277,7 @@ html[data-theme="dark"] .hero{background:radial-gradient(900px 500px at 85% -10%
       <h2 data-i18n="ct">Rejoignez Fayd aujourd'hui.</h2>
       <p data-i18n="cp">Créez votre compte en quelques secondes et commencez à partager vos reels, vos actus et vos fichiers.</p>
       <div class="cta" style="justify-content:center">
-        <a class="btn btn-primary" href="fayd.apk" download data-i18n="cb1">Télécharger l'APK</a>
+        <a class="btn btn-primary" href="https://raw.githubusercontent.com/OudineReda-devlopper/FAYD/refs/heads/main/fayd.apk" download data-i18n="cb1">Télécharger l'APK</a>
         <a class="btn btn-ghost" href="#features" data-i18n="cb2">En savoir plus</a>
       </div>
     </div>
@@ -376,7 +376,7 @@ let saved = null; try{ saved = localStorage.getItem('fayd_lang'); }catch(e){}
 setLang(saved && T[saved] ? saved : (navigator.language||'fr').slice(0,2) in T ? (navigator.language||'fr').slice(0,2) : 'fr');
 </script>
 <script>
-const APK_URL = 'fayd.apk';
+const APK_URL = 'https://raw.githubusercontent.com/OudineReda-devlopper/FAYD/refs/heads/main/fayd.apk';
 (function(){
   const root = document.documentElement;
   const btn = document.getElementById('themeBtn');
